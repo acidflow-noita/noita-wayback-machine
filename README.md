@@ -26,7 +26,7 @@ Note: SteamRE's Depot downloader (DD) comes as part of the archive, this is what
 Reference (I use [Steam DB to get manifests](https://steamdb.info/depot/881101/manifests/)):
 
 |    # | Release Date                     | Build (ManifestID)    | Release notes                                                                                                                               |     Branch/Tag |
-| ---: | :------------------------------- | :-------------------- | :------------------------------------------------------------------------------------------------------------------------------------------ | -------------: |
+| ---: | -------------------------------: | :-------------------- | :------------------------------------------------------------------------------------------------------------------------------------------ | -------------: |
 | 1. | 8 April 2024 – 17:02:11 UTC | `8688438849230844555` | [Release notes](https://github.com/acidflow-noita/noita-wayback-machine/blob/main/NOITA_BUILDS_RELEASE_NOTES/8688438849230844555/_release_notes.txt) | |
 | 2. | 6 April 2024 – 18:03:37 UTC | `3014226189621042329` | [Release notes](https://github.com/acidflow-noita/noita-wayback-machine/blob/main/NOITA_BUILDS_RELEASE_NOTES/3014226189621042329/_release_notes.txt) | noitabeta |
 | 3. | 6 April 2024 – 16:23:08 UTC | `3867242289467257120` | [Release notes](https://github.com/acidflow-noita/noita-wayback-machine/blob/main/NOITA_BUILDS_RELEASE_NOTES/3867242289467257120/_release_notes.txt) | noitabeta |
