@@ -25,6 +25,8 @@ Note: SteamRE's Depot downloader (DD) comes as part of the archive, this is what
 
 Reference (I use [Steam DB to get manifests](https://steamdb.info/depot/881101/manifests/)):
 
+## Most Recent Builds
+
 |    # | Release Date                     | Build (ManifestID)    | Release notes                                                                                                                               |     Branch/Tag |
 | ---: | -------------------------------: | :-------------------- | :------------------------------------------------------------------------------------------------------------------------------------------ | -------------: |
 | 1. | 8 April 2024 – 17:02:11 UTC | `8688438849230844555` | [Release notes](https://github.com/acidflow-noita/noita-wayback-machine/blob/main/NOITA_BUILDS_RELEASE_NOTES/8688438849230844555/_release_notes.txt) | |
@@ -37,6 +39,13 @@ Reference (I use [Steam DB to get manifests](https://steamdb.info/depot/881101/m
 | 8. | 3 April 2024 – 17:52:24 UTC | `5513470690188354417` | [Release notes](https://github.com/acidflow-noita/noita-wayback-machine/blob/main/NOITA_BUILDS_RELEASE_NOTES/5513470690188354417/_release_notes.txt) | noitabeta |
 | 9. | 27 March 2024 – 16:17:06 UTC | `8123667949228788829` | [Release notes](https://github.com/acidflow-noita/noita-wayback-machine/blob/main/NOITA_BUILDS_RELEASE_NOTES/8123667949228788829/_release_notes.txt) | noitabeta |
 | 10. | 26 March 2024 – 18:40:48 UTC | `7103824844280214625` | [Release notes](https://github.com/acidflow-noita/noita-wayback-machine/blob/main/NOITA_BUILDS_RELEASE_NOTES/7103824844280214625/_release_notes.txt) | noitabeta |
+
+
+## Older Builds
+<details><summary>Click To Show Older Builds</summary>
+
+|    # | Release Date                     | Build (ManifestID)    | Release notes                                                                                                                               |     Branch/Tag |
+| ---: | -------------------------------: | :-------------------- | :------------------------------------------------------------------------------------------------------------------------------------------ | -------------: |
 | 11. | 25 March 2024 – 16:01:47 UTC | `4967408118408941625`| [Release notes](https://github.com/acidflow-noita/noita-wayback-machine/blob/main/NOITA_BUILDS_RELEASE_NOTES/4967408118408941625/_release_notes.txt) | noitabeta |
 | 12. | 14 February 2024 – 06:20:34 UTC | `4378454801227783404`| [Release notes](https://github.com/acidflow-noita/noita-wayback-machine/blob/main/NOITA_BUILDS_RELEASE_NOTES/4378454801227783404/_release_notes.txt) | |
 | 13. | 12 February 2024 – 17:18:31 UTC | `3305119480764475641`| [Release notes](https://github.com/acidflow-noita/noita-wayback-machine/blob/main/NOITA_BUILDS_RELEASE_NOTES/3305119480764475641/_release_notes.txt) | noitabeta |
@@ -347,9 +356,10 @@ Reference (I use [Steam DB to get manifests](https://steamdb.info/depot/881101/m
 | 318. | 24 September 2019 – 15:00:50 UTC | `1552813324587133003` | [Release notes](https://github.com/acidflow-noita/noita-wayback-machine/blob/main/NOITA_BUILDS_RELEASE_NOTES/1552813324587133003/_release_notes.txt) |      streamers |
 | 319. | 24 September 2019 – 15:00:50 UTC | `910936296980076528`  | [Release notes](https://github.com/acidflow-noita/noita-wayback-machine/blob/main/NOITA_BUILDS_RELEASE_NOTES/910936296980076528/_release_notes.txt)  |                |
 
+</details>
 
 
-### Downloading release notes only
+## Downloading release notes only
 
 ```
 dotnet DepotDownloader.dll -app 881100 -depot 881101 -username STEAMUSERNAME -password STEAMPASSWORD -dir noita-wayback-machine\Downloaded\MANIFESTNUMBER -manifest MANIFESTNUMBER -filelist filelist.txt
