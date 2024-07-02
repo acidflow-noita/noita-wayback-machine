@@ -28,7 +28,7 @@ Reference (I use [Steam DB to get manifests](https://steamdb.info/depot/881101/m
 ## Most Recent Builds
 
 |    # | Release Date                     | Build (ManifestID)    | Release notes                                                                                                                               |     Branch/Tag |
-| ---: | -------------------------------: | :-------------------- | :------------------------------------------------------------------------------------------------------------------------------------------ | -------------: |
+| ---: | -------------------------------: | --------------------: | :------------------------------------------------------------------------------------------------------------------------------------------ | -------------: |
 | 1. | 30 April 2024 – 12:28:35 UTC | `3404464859817643674` | [Release notes](https://github.com/acidflow-noita/noita-wayback-machine/blob/main/NOITA_BUILDS_RELEASE_NOTES/3404464859817643674/_release_notes.txt) | |
 | 2. | 29 April 2024 – 22:02:26 UTC | `5920488978539368288` | [Release notes](https://github.com/acidflow-noita/noita-wayback-machine/blob/main/NOITA_BUILDS_RELEASE_NOTES/5920488978539368288/_release_notes.txt) | noitabeta|
 | 3. | 29 April 2024 – 15:57:17 UTC | `57875123579082745` | [Release notes](https://github.com/acidflow-noita/noita-wayback-machine/blob/main/NOITA_BUILDS_RELEASE_NOTES/57875123579082745/_release_notes.txt) | noitabeta |
@@ -46,7 +46,7 @@ Reference (I use [Steam DB to get manifests](https://steamdb.info/depot/881101/m
 <details><summary>Click To Show Older Builds</summary>
 
 |    # | Release Date                     | Build (ManifestID)    | Release notes                                                                                                                               |     Branch/Tag |
-| ---: | -------------------------------: | :-------------------- | :------------------------------------------------------------------------------------------------------------------------------------------ | -------------: |
+| ---: | -------------------------------: | --------------------: | :------------------------------------------------------------------------------------------------------------------------------------------ | -------------: |
 | 11. | 5 April 2024 – 15:33:35 UTC | `4567736227871669318` | [Release notes](https://github.com/acidflow-noita/noita-wayback-machine/blob/main/NOITA_BUILDS_RELEASE_NOTES/4567736227871669318/_release_notes.txt) | noitabeta |
 | 12. | 5 April 2024 – 12:48:20 UTC | `1140832049372522074` | [Release notes](https://github.com/acidflow-noita/noita-wayback-machine/blob/main/NOITA_BUILDS_RELEASE_NOTES/1140832049372522074/_release_notes.txt) | noitabeta |
 | 13. | 4 April 2024 – 16:02:11 UTC | `9168198299171001952` | [Release notes](https://github.com/acidflow-noita/noita-wayback-machine/blob/main/NOITA_BUILDS_RELEASE_NOTES/9168198299171001952/_release_notes.txt) | noitabeta |
