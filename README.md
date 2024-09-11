@@ -14,11 +14,12 @@ You can either use my [release with DepotDownloader (DD) built on my machine](ht
 
 ## Using Noita Wayback Machine
 
+1. Download the [latest release of the Machine](https://github.com/acidflow-noita/noita-wayback-machine/releases/latest)
 1. Double click `NoitaWaybackMachine.bat` or right click it and run as Administrator.
-2. Copy a build number you want to play and right click the terminal window to paste it (e.g. `226707737181927261`).
-3. Press Enter.
-4. Login with Steam. After that the build will download and automatically launch `Noita.exe` from that build.
-5. Enjoy playing the game.
+1. Copy a build number you want to play and right click the terminal window to paste it (e.g. `226707737181927261`).
+1. Press Enter.
+1. Login with Steam. After that the build will download and automatically launch `Noita.exe` from that build.
+1. Enjoy playing the game.
 
 Note: SteamRE's Depot downloader (DD) comes as part of the archive, this is what is used to download builds. DD has been repacked as self-contained in order to save you several clicks requiring .Net 6.0 download and installation.
 
