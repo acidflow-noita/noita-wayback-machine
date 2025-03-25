@@ -8,9 +8,7 @@ This repo contains info about every publically available release of the game, in
 `NoitaWaybackMachine.bat` script which allows you downloading and playing every publically available Noita build (any of 280, see table below, you have to have Noita in your Steam Library).
 
 Release notes file that came with each specific build is linked in the table below.  
-If you are looking for some change that occured in one of the builds, just open the latest release [notes file](https://github.com/acidflow-noita/noita-wayback-machine/blob/main/NOITA_BUILDS_RELEASE_NOTES/3073354513970942281/_release_notes.txt), it contains complete log for all of them (Nolla's release notes are not just diff-logs, each file contains previous history).
-
-You can either use my [release with DepotDownloader (DD) built on my machine](https://github.com/acidflow-noita/noita-wayback-machine/releases/download/v1.0.0/1.0.0.zip), or just get [the batch file](https://raw.githubusercontent.com/acidflow-noita/noita-wayback-machine/main/NoitaWaybackMachine.bat) and download DD from [their official release](https://github.com/SteamRE/DepotDownloader/releases/latest), you will have to change the `downloaderHead` path on line 9 of the `.bat` file in order to run it.
+If you are looking for some change that occured in one of the builds, just open the latest [release notes file](https://github.com/acidflow-noita/noita-wayback-machine/blob/main/NOITA_BUILDS_RELEASE_NOTES/1707227655636660075/_release_notes.txt), it contains complete log for all of them (Nolla's release notes are not just diff-logs, each file contains previous history).
 
 ## Using Noita Wayback Machine
 
