@@ -5,7 +5,7 @@
 **Time machine for Noita. Play any public build of the game.**
 
 This repo contains info about every publically available release of the game, including `beta` branch.
-`NoitaWaybackMachine.bat` script which allows you downloading and playing every publically available Noita build (any of 280, see table below, you have to have Noita in your Steam Library).
+`NoitaWaybackMachine.bat` script which allows you downloading and playing every publically available Noita build (any of 333, see table below, you have to have Noita in your Steam Library).
 
 Release notes file that came with each specific build is linked in the table below.  
 If you are looking for some change that occured in one of the builds, just open the latest [release notes file](https://github.com/acidflow-noita/noita-wayback-machine/blob/main/NOITA_BUILDS_RELEASE_NOTES/1707227655636660075/_release_notes.txt), it contains complete log for all of them (Nolla's release notes are not just diff-logs, each file contains previous history).
